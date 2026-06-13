@@ -36,6 +36,10 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+        with:
+          # Turn Pages on automatically (build type = GitHub Actions) so no
+          # manual Settings → Pages toggle is needed on a fresh repo.
+          enablement: true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
