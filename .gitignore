@@ -1,0 +1,10 @@
+# Editor / agent state (not part of the app)
+.omc/
+.claude/
+.playwright-mcp/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
