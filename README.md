@@ -4,7 +4,19 @@ A web-based visual editor for **KDE Plasma 6** custom tiling layouts. Drag, resi
 split and snap tiles on a virtual monitor, then export a `~/.config/kwinrc`-ready
 `[Tiling]` configuration. Pure static site — no build, no backend.
 
-**Live:** https://&lt;your-username&gt;.github.io/kwin-tiling-editor/
+> ⚡ **Fully vibecoded miniproject** — designed and built end-to-end with
+> [Claude Code](https://claude.com/claude-code).
+
+**Live:** https://morvy.github.io/kwin-tiling-editor/
+
+## Why
+
+The main advantage over hand-editing `kwinrc` or KWin's built-in tile editor:
+
+- **Pixel-perfect tiling** — place and size tiles to exact pixels (or clean
+  fractions) instead of nudging dividers by eye.
+- **Easy overlapping tiles** — freely create tiles that overlap, which the
+  built-in editor makes awkward.
 
 ## Features
 
