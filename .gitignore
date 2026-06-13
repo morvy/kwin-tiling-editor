@@ -3,6 +3,9 @@
 .claude/
 .playwright-mcp/
 
+# Node (only used for release tooling; no runtime deps)
+node_modules/
+
 # OS / editor cruft
 .DS_Store
 Thumbs.db

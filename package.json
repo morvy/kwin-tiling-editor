@@ -1,0 +1,14 @@
+{
+  "name": "kwin-tiling-editor",
+  "version": "0.1.0",
+  "description": "Web-based visual editor for KDE Plasma 6 tiling layouts",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "version": "node scripts/sync-version.js && git add index.html",
+    "release:patch": "npm version patch -m \"release v%s\"",
+    "release:minor": "npm version minor -m \"release v%s\"",
+    "release:major": "npm version major -m \"release v%s\""
+  }
+}
